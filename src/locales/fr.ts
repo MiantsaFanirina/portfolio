@@ -2,9 +2,9 @@
 
 export const fr: Locale = {
   meta: {
-    title: "Fabiola Raharimanana — Développeuse Junior",
+    title: "Fabiola Raharimanana - Développeuse Junior",
     description:
-      "Portfolio de Fabiola Raharimanana, développeuse junior basée à Paris. Projets web, Java, mobile et travaux d'équipe — en recherche d'un stage en développement logiciel en France.",
+      "Portfolio de Fabiola Raharimanana, développeuse junior basée à Paris. Projets web, Java, mobile et travaux d'équipe - en recherche d'un stage en développement logiciel en France.",
   },
   nav: {
     work: "Projets",
@@ -78,7 +78,7 @@ export const fr: Locale = {
     title: "Code & projets",
     meta: "Depuis GitHub",
     view: "Voir GitHub",
-    subtitle: "Dépôts publics — mis à jour en direct depuis GitHub",
+    subtitle: "Dépôts publics - mis à jour en direct depuis GitHub",
   },
   contact: {
     label: "Contact",

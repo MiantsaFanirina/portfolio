@@ -1,8 +1,8 @@
 ﻿export const en = {
   meta: {
-    title: "Fabiola Raharimanana — Junior Software Developer",
+    title: "Fabiola Raharimanana - Junior Software Developer",
     description:
-      "Portfolio of Fabiola Raharimanana, junior software developer based in Paris. Web, Java, mobile and team projects — looking for a software development internship in France.",
+      "Portfolio of Fabiola Raharimanana, junior software developer based in Paris. Web, Java, mobile and team projects - looking for a software development internship in France.",
   },
   nav: {
     work: "Work",
@@ -76,7 +76,7 @@
     title: "Code & Projects",
     meta: "From GitHub",
     view: "View GitHub",
-    subtitle: "Public repositories — updated live from GitHub",
+    subtitle: "Public repositories - updated live from GitHub",
   },
   contact: {
     label: "Contact",

@@ -1,4 +1,4 @@
-﻿# Fabiola Raharimanana — Portfolio
+﻿# Fabiola Raharimanana - Portfolio
 
 Portfolio personnel de Fabiola Raharimanana, développeuse junior basée à Paris.
 

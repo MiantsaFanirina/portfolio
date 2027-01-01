@@ -23,7 +23,7 @@ export function Footer() {
 
         <div className="footer__meta">
           <span className="t-mono">
-            © {year} — {t.footer.rights}
+            © {year} - {t.footer.rights}
           </span>
           <span className="t-mono">{t.footer.built}</span>
         </div>

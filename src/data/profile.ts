@@ -3,7 +3,7 @@
 export interface CapabilityGroup {
   index: string;
   title: Localized;
-  items: string[];
+  items: Localized[];
 }
 
 export interface ExperienceItem {
@@ -42,55 +42,55 @@ export const capabilities: CapabilityGroup[] = [
     index: "01",
     title: { en: "Web Development", fr: "Développement web" },
     items: [
-      "React.js",
-      "JavaScript / TypeScript",
-      "HTML / CSS",
-      "Node.js / Express.js",
-      "API REST",
-      "WordPress / PrestaShop",
+      { en: "React.js", fr: "React.js" },
+      { en: "JavaScript / TypeScript", fr: "JavaScript / TypeScript" },
+      { en: "HTML / CSS", fr: "HTML / CSS" },
+      { en: "Node.js / Express.js", fr: "Node.js / Express.js" },
+      { en: "REST APIs", fr: "API REST" },
+      { en: "WordPress / PrestaShop", fr: "WordPress / PrestaShop" },
     ],
   },
   {
     index: "02",
     title: { en: "Software & Mobile", fr: "Logiciel & mobile" },
     items: [
-      "Java (POO)",
-      "Python",
-      "Android (Java)",
-      "PHP",
-      "Algorithmique & structures de données",
-      "UML / modélisation",
+      { en: "Java (OOP)", fr: "Java (POO)" },
+      { en: "Python", fr: "Python" },
+      { en: "Android (Java)", fr: "Android (Java)" },
+      { en: "PHP", fr: "PHP" },
+      { en: "Algorithms & data structures", fr: "Algorithmique & structures de données" },
+      { en: "UML / modeling", fr: "UML / modélisation" },
     ],
   },
   {
     index: "03",
     title: { en: "Data & Systems", fr: "Données & systèmes" },
     items: [
-      "Bases de données SQL",
-      "Modélisation MCD / migration",
-      "Réseaux locaux & configuration",
-      "Analyse de données (bases)",
-      "Git & gestion de versions",
-      "Documentation technique",
+      { en: "SQL databases", fr: "Bases de données SQL" },
+      { en: "ERD modeling / migration", fr: "Modélisation MCD / migration" },
+      { en: "Local networks & configuration", fr: "Réseaux locaux & configuration" },
+      { en: "Data analysis (basics)", fr: "Analyse de données (bases)" },
+      { en: "Git & version control", fr: "Git & gestion de versions" },
+      { en: "Technical documentation", fr: "Documentation technique" },
     ],
   },
   {
     index: "04",
     title: { en: "Ways of working", fr: "Façon de travailler" },
     items: [
-      "Travail en équipe",
-      "Revue de code",
-      "Résolution de problèmes",
-      "Apprentissage rapide",
-      "Autonomie & rigueur",
-      "Communication claire",
+      { en: "Teamwork", fr: "Travail en équipe" },
+      { en: "Code review", fr: "Revue de code" },
+      { en: "Problem solving", fr: "Résolution de problèmes" },
+      { en: "Fast learning", fr: "Apprentissage rapide" },
+      { en: "Autonomy & rigor", fr: "Autonomie & rigueur" },
+      { en: "Clear communication", fr: "Communication claire" },
     ],
   },
 ];
 
 export const experience: ExperienceItem[] = [
   {
-    year: "2024 — 2025",
+    year: "2024 - 2025",
     role: { en: "Web Developer", fr: "Développeuse web" },
     org: { en: "MARKETICA, Antananarivo", fr: "MARKETICA, Antananarivo" },
     note: {
@@ -99,7 +99,7 @@ export const experience: ExperienceItem[] = [
     },
   },
   {
-    year: "2023 — 2024",
+    year: "2023 - 2024",
     role: { en: "Junior Web Developer", fr: "Développeuse web junior" },
     org: { en: "PROGRESSIO, Antananarivo", fr: "PROGRESSIO, Antananarivo" },
     note: {

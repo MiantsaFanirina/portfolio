@@ -23,8 +23,8 @@ export function Capabilities() {
                 <h3 className="caps__title">{group.title[lang]}</h3>
                 <ul className="caps__list">
                   {group.items.map((item) => (
-                    <li key={item} className="caps__list-item">
-                      {item}
+                    <li key={item.en} className="caps__list-item">
+                      {item[lang]}
                     </li>
                   ))}
                 </ul>

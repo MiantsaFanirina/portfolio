@@ -21,14 +21,14 @@ export interface Project {
   categoryKey: CategoryKey;
   year: string;
   technologies: string[];
-  githubUrl - : string;
-  liveUrl - : string;
+  githubUrl?: string;
+  liveUrl?: string;
   previewMode: PreviewMode;
   tier: ProjectTier;
-  featured - : boolean;
-  role - : Localized;
-  highlights - : { en: string[]; fr: string[] };
-  images - : string[];
+  featured?: boolean;
+  role?: Localized;
+  highlights?: { en: string[]; fr: string[] };
+  images?: string[];
 }
 
 export const projects: Project[] = [
@@ -62,6 +62,40 @@ export const projects: Project[] = [
         "Interface web de prise et gestion des rendez-vous/consultations",
         "Projet multi-composants : web PHP, serveur Java, client Python",
         "Travail d'équipe avec gestion des rôles",
+      ],
+    },
+  },
+  {
+    id: "pleinmalin",
+    slug: "pleinmalin",
+    title: "PleinMalin",
+    description: {
+      en: "A web app to compare fuel prices across France with an interactive map (region → department → city) and geolocation. Built as a team project.",
+      fr: "Une application web pour consulter et comparer les prix des carburants en France avec une carte interactive (région → département → ville) et géolocalisation. Projet réalisé en équipe.",
+    },
+    category: { en: "Web - Full-Stack", fr: "Web - Full-Stack" },
+    categoryKey: "web",
+    year: "2025–2026",
+    technologies: ["PHP", "JavaScript", "CSS", "API", "SVG"],
+    githubUrl: "https://github.com/lilsis01234/projet_web",
+    liveUrl: "https://projetweb-alpha.vercel.app",
+    previewMode: "iframe",
+    tier: "featured",
+    featured: true,
+    role: { en: "Web developer (team of 2)", fr: "Développeuse web (binôme)" },
+    images: ["https://opengraph.githubassets.com/1/lilsis01234/projet_web"],
+    highlights: {
+      en: [
+        "Interactive map to browse regions, departments and cities",
+        "Fuel price lookup and station details with data integration",
+        "Geolocation and search flow for nearby stations",
+        "Team project versioned with Git",
+      ],
+      fr: [
+        "Carte interactive pour parcourir régions, départements et villes",
+        "Consultation des prix et détails des stations avec intégration de données",
+        "Géolocalisation et recherche de stations à proximité",
+        "Projet en binôme versionné avec Git",
       ],
     },
   },
