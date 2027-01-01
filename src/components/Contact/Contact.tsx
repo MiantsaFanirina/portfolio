@@ -43,7 +43,7 @@ export function Contact() {
     {
       label: "CV",
       value: lang === "fr" ? "Télécharger le CV (PDF)" : "Download CV (PDF)",
-      href: "/cv-fabiola-raharimanana.pdf",
+      href: "/CV-Fabiola-Raharimanana.pdf",
       cursor: "OPEN",
       external: true,
       download: true,
