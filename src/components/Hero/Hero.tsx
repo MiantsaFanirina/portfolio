@@ -63,18 +63,29 @@ export function Hero() {
             {heroStatement[lang]}
           </motion.p>
 
-          <motion.div
-            className="hero__index"
-            variants={stagger(0.08, 0.9)}
-            initial="hidden"
-            animate="show"
-          >
+          <div className="hero__lower-right">
+            <motion.div
+              className="hero__portrait"
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.9, ease: EASE.out, delay: 0.8 }}
+            >
+              <img src="/photo-fabiola.png" alt="Fabiola Raharimanana" />
+            </motion.div>
+
+            <motion.div
+              className="hero__index"
+              variants={stagger(0.08, 0.9)}
+              initial="hidden"
+              animate="show"
+            >
             <motion.span variants={lineReveal}>{t.hero.intro}</motion.span>
             <motion.span variants={lineReveal}>EST. 2023</motion.span>
             <motion.span variants={lineReveal}>
               {String(projects.length).padStart(2, "0")} PROJETS
             </motion.span>
-          </motion.div>
+            </motion.div>
+          </div>
         </div>
       </div>
 
